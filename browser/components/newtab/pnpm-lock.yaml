@@ -41,7 +41,7 @@ importers:
         version: 3.0.5
       babel-loader:
         specifier: 8.2.3
-        version: 8.2.3(@babel/core@7.23.5)(webpack@5.89.0(webpack-cli@4.9.1))
+        version: 8.2.3(@babel/core@7.23.5)(webpack@5.89.0)
       chai:
         specifier: 4.3.4
         version: 4.3.4
@@ -83,10 +83,10 @@ importers:
         version: 0.3.8
       karma-webpack:
         specifier: 5.0.0
-        version: 5.0.0(webpack@5.89.0(webpack-cli@4.9.1))
+        version: 5.0.0(webpack@5.89.0)
       lodash:
-        specifier: 4.17.21
-        version: 4.17.21
+        specifier: 4.18.1
+        version: 4.18.1
       mocha:
         specifier: 9.2.2
         version: 9.2.2
@@ -104,7 +104,7 @@ importers:
         version: 15.7.2
       raw-loader:
         specifier: 4.0.2
-        version: 4.0.2(webpack@5.89.0(webpack-cli@4.9.1))
+        version: 4.0.2(webpack@5.89.0)
       rimraf:
         specifier: 3.0.2
         version: 3.0.2
@@ -322,6 +322,9 @@ packages:
 
   '@sinonjs/text-encoding@0.7.2':
     resolution: {integrity: sha512-sXXKG+uL9IrKqViTtao2Ws6dy0znu9sOaP1di/jKGW1M6VssO8vlpXCQcpZ+jisQ1tTFAC5Jo/EOzFbggBagFQ==}
+    deprecated: |-
+      Deprecated: no longer maintained and no longer used by Sinon packages. See
+        https://github.com/sinonjs/nise/issues/243 for replacement details.
 
   '@socket.io/component-emitter@3.1.2':
     resolution: {integrity: sha512-9BCxFwvbGg/RsZK9tjXd8s4UcwR0MWeFQ1XEKIQVVvAGJyINdrqKMcTRyLoK8Rse1GjzLV9cwjWV1olXRWEXVA==}
@@ -439,6 +442,7 @@ packages:
 
   acorn-import-assertions@1.9.0:
     resolution: {integrity: sha512-cmMwop9x+8KFhxvKrKfPYmN6/pKTYYHBqLa0DfvVZcKMJWNyWLnaqND7dx/qn66R7ewM1UX5XMaDVP5wlVTaVA==}
+    deprecated: package has been renamed to acorn-import-attributes
     peerDependencies:
       acorn: ^8
 
@@ -1047,11 +1051,11 @@ packages:
 
   glob@7.2.0:
     resolution: {integrity: sha512-lmLf6gtyrPq8tTjSmrO94wBeQbFR3HbLHbuyD69wuyQkImp2hWqMGB47OX65FBkPffO641IP9jWa1z4ivqG26Q==}
-    deprecated: Glob versions prior to v9 are no longer supported
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   glob@7.2.3:
     resolution: {integrity: sha512-nFR0zLpU2YCaRxwoCJvL6UvCH2JFyFVIvwTLsIf21AuHlMskA1hhTdk+LlYJtOlYt9v6dvszD2BGRqBL+iQK9Q==}
-    deprecated: Glob versions prior to v9 are no longer supported
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   globals@11.12.0:
     resolution: {integrity: sha512-WOBp/EEGUiIsJSp7wcv/y6MO+lV9UoncWqxuFfm8eBwzWNgyfBd6Gz+IeKQ9jCmyhoH99g15M3T+QaVHFjizVA==}
@@ -1436,12 +1440,14 @@ packages:
 
   lodash.get@4.4.2:
     resolution: {integrity: sha512-z+Uw/vLuy6gQe8cfaFWD7p0wVv8fJl3mbzXh33RS+0oW2wvUqiRXiQ69gLWSLpgB5/6sU+r6BlQR0MBILadqTQ==}
+    deprecated: This package is deprecated. Use the optional chaining (?.) operator instead.
 
   lodash.isequal@4.5.0:
     resolution: {integrity: sha512-pDo3lu8Jhfjqls6GkMgpahsF9kCyayhgykjyLMNFTKWrpVdAQtYyB4muAMWozBB4ig/dtWAmsMxLEI8wuz+DYQ==}
+    deprecated: This package is deprecated. Use require('node:util').isDeepStrictEqual instead.
 
-  lodash@4.17.21:
-    resolution: {integrity: sha512-v2kDEe57lecTulaDIuNTPy3Ry4gLGJ6Z1O3vE1krgXZNrsQ+LFTGHVxVjcXPs17LhbZVGedAJv8XZ1tvj5FvSg==}
+  lodash@4.18.1:
+    resolution: {integrity: sha512-dMInicTPVE8d1e5otfwmmjlxkZoUpiVLwyeTdUsi/Caj/gfzzblBcCE5sRHV/AsjuCmxWrte2TNGSYuCeCq+0Q==}
 
   log-symbols@2.2.0:
     resolution: {integrity: sha512-VeIAFslyIerEJLXHziedo2basKbMKtTw3vfn5IzG0XTjhAVEJyNHnL2p7vc+wBDSdQuUpNw3M2u6xb9QsAY5Eg==}
@@ -1544,8 +1550,8 @@ packages:
     engines: {node: ^10 || ^12 || ^13.7 || ^14 || >=15.0.1}
     hasBin: true
 
-  nanoid@3.3.7:
-    resolution: {integrity: sha512-eSRppjcPIatRIMC1U6UngP8XFcz8MQWGQdt1MTBQ7NaAmvXDfvNxbvWV3x2y6CdEUciCSsDHDQZbhYaB8QEo2g==}
+  nanoid@3.3.12:
+    resolution: {integrity: sha512-ZB9RH/39qpq5Vu6Y+NmUaFhQR6pp+M2Xt76XBnEwDaGcVAqhlvxrl3B2bKS5D3NH3QR76v3aSrKaF/Kiy7lEtQ==}
     engines: {node: ^10 || ^12 || ^13.7 || ^14 || >=15.0.1}
     hasBin: true
 
@@ -1707,6 +1713,9 @@ packages:
 
   picocolors@1.0.1:
     resolution: {integrity: sha512-anP1Z8qwhkbmu7MFP5iTt+wQKXgwzf7zTyGlcdzabySa9vd0Xt392U0rVmz9poOaBj0uHJKyyo9/upk0HrEQew==}
+
+  picocolors@1.1.1:
+    resolution: {integrity: sha512-xceH2snhtb5M9liqDsmEw56le376mTZkEX/jEb/RxNFyegNul7eNslCXP9FDj/Lcu0X8KEyMceP2ntpaHrDEVA==}
 
   picomatch@2.3.1:
     resolution: {integrity: sha512-JU3teHTNjmE2VCGFzuY8EXzCDVwEqB2a8fsIvwaStHhAWJEeVd1o1QD80CU6+ZdEXXSLbSsuLwJjkCBWqRQUVA==}
@@ -2011,8 +2020,8 @@ packages:
     resolution: {integrity: sha512-DmeAkF6cwM9jSfmp6Dr/5/mfMwb5Z5qRrSXLpo3Fq5SqyU8CMF15jIN4ZhfSwu35ksM1qmHZDQ/DK5XTccSTvA==}
     engines: {node: '>=10.2.0'}
 
-  source-map-js@1.2.0:
-    resolution: {integrity: sha512-itJW8lvSA0TXEphiRoawsCksnlf8SyvmFzIhltqAHluXd88pkCd+cXJVHTDwdCr0IzwptSm035IHQktUu1QUMg==}
+  source-map-js@1.2.1:
+    resolution: {integrity: sha512-UXWMKhLOwVKb728IUtQPXxfYU+usdybtUrK/8uGE8CQMvrhOpwvzDBwj0QhSL7MQc7vIsISBG8VQ8+IDQxpfQA==}
     engines: {node: '>=0.10.0'}
 
   source-map-support@0.5.21:
@@ -2708,17 +2717,17 @@ snapshots:
       '@webassemblyjs/ast': 1.12.1
       '@xtuc/long': 4.2.2
 
-  '@webpack-cli/configtest@1.2.0(webpack-cli@4.9.1(webpack@5.89.0))(webpack@5.89.0(webpack-cli@4.9.1))':
+  '@webpack-cli/configtest@1.2.0(webpack-cli@4.9.1)(webpack@5.89.0)':
     dependencies:
       webpack: 5.89.0(webpack-cli@4.9.1)
       webpack-cli: 4.9.1(webpack@5.89.0)
 
-  '@webpack-cli/info@1.5.0(webpack-cli@4.9.1(webpack@5.89.0))':
+  '@webpack-cli/info@1.5.0(webpack-cli@4.9.1)':
     dependencies:
       envinfo: 7.13.0
       webpack-cli: 4.9.1(webpack@5.89.0)
 
-  '@webpack-cli/serve@1.7.0(webpack-cli@4.9.1(webpack@5.89.0))':
+  '@webpack-cli/serve@1.7.0(webpack-cli@4.9.1)':
     dependencies:
       webpack-cli: 4.9.1(webpack@5.89.0)
 
@@ -2832,7 +2841,7 @@ snapshots:
     dependencies:
       possible-typed-array-names: 1.0.0
 
-  babel-loader@8.2.3(@babel/core@7.23.5)(webpack@5.89.0(webpack-cli@4.9.1)):
+  babel-loader@8.2.3(@babel/core@7.23.5)(webpack@5.89.0):
     dependencies:
       '@babel/core': 7.23.5
       find-cache-dir: 3.3.2
@@ -3813,7 +3822,7 @@ snapshots:
     dependencies:
       graceful-fs: 4.2.11
 
-  karma-webpack@5.0.0(webpack@5.89.0(webpack-cli@4.9.1)):
+  karma-webpack@5.0.0(webpack@5.89.0):
     dependencies:
       glob: 7.2.3
       minimatch: 3.1.2
@@ -3833,7 +3842,7 @@ snapshots:
       graceful-fs: 4.2.11
       http-proxy: 1.18.1
       isbinaryfile: 4.0.10
-      lodash: 4.17.21
+      lodash: 4.18.1
       log4js: 6.9.1
       mime: 2.6.0
       minimatch: 3.1.2
@@ -3891,7 +3900,7 @@ snapshots:
 
   lodash.isequal@4.5.0: {}
 
-  lodash@4.17.21: {}
+  lodash@4.18.1: {}
 
   log-symbols@2.2.0:
     dependencies:
@@ -4008,7 +4017,7 @@ snapshots:
 
   nanoid@3.3.1: {}
 
-  nanoid@3.3.7: {}
+  nanoid@3.3.12: {}
 
   nearley@2.20.1:
     dependencies:
@@ -4173,6 +4182,8 @@ snapshots:
 
   picocolors@1.0.1: {}
 
+  picocolors@1.1.1: {}
+
   picomatch@2.3.1: {}
 
   pidtree@0.3.1: {}
@@ -4193,9 +4204,9 @@ snapshots:
 
   postcss@8.4.40:
     dependencies:
-      nanoid: 3.3.7
-      picocolors: 1.0.1
-      source-map-js: 1.2.0
+      nanoid: 3.3.12
+      picocolors: 1.1.1
+      source-map-js: 1.2.1
 
   prop-types-exact@1.2.5:
     dependencies:
@@ -4252,7 +4263,7 @@ snapshots:
       iconv-lite: 0.4.24
       unpipe: 1.0.0
 
-  raw-loader@4.0.2(webpack@5.89.0(webpack-cli@4.9.1)):
+  raw-loader@4.0.2(webpack@5.89.0):
     dependencies:
       loader-utils: 2.0.4
       schema-utils: 3.3.0
@@ -4519,7 +4530,7 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  source-map-js@1.2.0: {}
+  source-map-js@1.2.1: {}
 
   source-map-support@0.5.21:
     dependencies:
@@ -4618,7 +4629,7 @@ snapshots:
 
   tapable@2.2.1: {}
 
-  terser-webpack-plugin@5.3.10(webpack@5.89.0(webpack-cli@4.9.1)):
+  terser-webpack-plugin@5.3.10(webpack@5.89.0):
     dependencies:
       '@jridgewell/trace-mapping': 0.3.25
       jest-worker: 27.5.1
@@ -4729,9 +4740,9 @@ snapshots:
   webpack-cli@4.9.1(webpack@5.89.0):
     dependencies:
       '@discoveryjs/json-ext': 0.5.7
-      '@webpack-cli/configtest': 1.2.0(webpack-cli@4.9.1(webpack@5.89.0))(webpack@5.89.0(webpack-cli@4.9.1))
-      '@webpack-cli/info': 1.5.0(webpack-cli@4.9.1(webpack@5.89.0))
-      '@webpack-cli/serve': 1.7.0(webpack-cli@4.9.1(webpack@5.89.0))
+      '@webpack-cli/configtest': 1.2.0(webpack-cli@4.9.1)(webpack@5.89.0)
+      '@webpack-cli/info': 1.5.0(webpack-cli@4.9.1)
+      '@webpack-cli/serve': 1.7.0(webpack-cli@4.9.1)
       colorette: 2.0.20
       commander: 7.2.0
       execa: 5.1.1
@@ -4744,7 +4755,7 @@ snapshots:
 
   webpack-merge@4.2.2:
     dependencies:
-      lodash: 4.17.21
+      lodash: 4.18.1
 
   webpack-merge@5.10.0:
     dependencies:
@@ -4777,7 +4788,7 @@ snapshots:
       neo-async: 2.6.2
       schema-utils: 3.3.0
       tapable: 2.2.1
-      terser-webpack-plugin: 5.3.10(webpack@5.89.0(webpack-cli@4.9.1))
+      terser-webpack-plugin: 5.3.10(webpack@5.89.0)
       watchpack: 2.4.1
       webpack-sources: 3.2.3
     optionalDependencies:
